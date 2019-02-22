@@ -1,1 +1,1 @@
-- gruppo facebook (id=592628162) https://www.facebook.com/groups/albopop
+- gruppo facebook https://www.facebook.com/groups/albopop
